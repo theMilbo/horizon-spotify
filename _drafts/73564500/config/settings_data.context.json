@@ -9,5 +9,49 @@
  */
 {
   "context": {},
-  "current": {}
+  "current": {
+    "color_schemes": {
+      "scheme-1": {
+        "settings": {
+          "background": "#ebdcc6",
+          "input_background": "#fff8ef",
+          "variant_background_color": "#fff8ef"
+        }
+      },
+      "scheme-2": {
+        "settings": {
+          "background": "#e7cfc5",
+          "variant_background_color": "#fff8ef"
+        }
+      },
+      "scheme-3": {
+        "settings": {
+          "background": "#1f563d",
+          "foreground_heading": "#fff8eb",
+          "foreground": "#fff8eb",
+          "primary": "#fff8eb",
+          "primary_hover": "#f3d8b7",
+          "border": "#b04a52",
+          "primary_button_background": "#9e3441",
+          "primary_button_text": "#ffffff",
+          "primary_button_border": "#9e3441",
+          "primary_button_hover_background": "#7e2733",
+          "primary_button_hover_text": "#ffffff",
+          "primary_button_hover_border": "#7e2733"
+        }
+      },
+      "scheme-4": {
+        "settings": {}
+      },
+      "scheme-5": {
+        "settings": {}
+      },
+      "scheme-6": {
+        "settings": {}
+      },
+      "scheme-58084d4c-a86e-4d0a-855e-a0966e5043f7": {
+        "settings": {}
+      }
+    }
+  }
 }
